@@ -1,0 +1,10 @@
+/* src/index.css */
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Tambahkan ini untuk efek smooth scroll */
+html {
+  scroll-behavior: smooth;
+}
